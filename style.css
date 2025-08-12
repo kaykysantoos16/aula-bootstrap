@@ -1,0 +1,10 @@
+.carousel-item img {
+    height: 550px;
+    object-fit: cover;
+}
+
+#body {
+    margin-left: 50px;
+}
+
+.ajuda {margin-left: 50px; margin-right: 50px;}
